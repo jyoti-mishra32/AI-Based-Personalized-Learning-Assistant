@@ -1,0 +1,127 @@
+
+.history-container {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 24px;
+    color: #f1f5f9;
+}
+
+.history-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 32px;
+}
+
+.history-header h1 {
+    margin: 8px 0;
+}
+
+.history-header p {
+    color: #b8c6e3;
+}
+
+.eyebrow {
+    color: #22d3ee !important;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.back-btn,
+.delete-assessment-btn {
+    display: inline-block;
+    padding: 10px 16px;
+    border: none;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.back-btn {
+    background: #28334b;
+    color: white;
+}
+
+.history-list {
+    display: grid;
+    gap: 16px;
+}
+
+.history-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding: 22px;
+    background: #151d33;
+    border: 1px solid #28334b;
+    border-radius: 14px;
+}
+
+.history-card h3 {
+    margin: 0 0 10px;
+}
+
+.history-card p {
+    margin: 6px 0;
+    color: #b8c6e3;
+}
+
+.delete-assessment-btn {
+    background: #991b1b;
+    color: white;
+}
+
+.delete-assessment-btn:hover {
+    background: #b91c1c;
+}
+
+.delete-assessment-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.history-message {
+    margin-bottom: 20px;
+    color: #b8c6e3;
+}
+
+@media (max-width: 650px) {
+    .history-header,
+    .history-card {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
+
+
+/* Improve text readability */
+.history-container {
+    color: #f1f5f9;
+}
+
+.history-header h1 {
+    color: #f1f5f9;
+}
+
+.history-header p,
+.history-message,
+.history-card p {
+    color: #cbd5e1;
+}
+
+.history-card h3 {
+    color: #ffffff;
+}
+
+.history-container {
+    background: #0b1120;
+    border-radius: 18px;
+}
+
+body {
+    background: #080d19;
+}

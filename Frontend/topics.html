@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Explore Topics | AI-Based Personalized Learning Assistant</title>
+
+    <link rel="stylesheet" href="css/topics.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <a href="dashboard.html" class="logo">
+            AI-Based Personalized Learning Assistant
+        </a>
+
+        <nav>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="subjects.html">Subjects</a>
+            <a href="#" id="logoutBtn">Logout</a>
+        </nav>
+    </header>
+
+    <main class="topics-page">
+
+        <section class="page-header">
+            <p class="eyebrow">LEARN STEP BY STEP</p>
+
+            <h1 id="subjectTitle">Explore Topics</h1>
+
+            <p>
+                Select a topic, understand the concepts,
+                and prepare for your assessment.
+            </p>
+        </section>
+
+        <p id="topicsMessage" class="message">
+            Loading topics...
+        </p>
+
+        <section id="topicsList" class="topics-grid">
+            <!-- Topics will load from the database -->
+        </section>
+
+        <a href="subjects.html" class="back-link">
+            ← Back to Subjects
+        </a>
+
+    </main>
+
+    <footer>
+        <p>AI-Based Personalized Learning Assistant</p>
+    </footer>
+
+    <script src="js/topics.js"></script>
+
+</body>
+</html>

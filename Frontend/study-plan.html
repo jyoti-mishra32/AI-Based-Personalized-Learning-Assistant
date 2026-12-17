@@ -1,0 +1,102 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Study Plan | AI Learning Assistant</title>
+    <link rel="stylesheet" href="css/dashboard.css">
+    <style>
+        * { box-sizing: border-box; }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            background: #0b1020;
+            color: #f8fafc;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        .container {
+            width: min(100% - 32px, 900px);
+            margin: auto;
+            padding: 36px 0;
+        }
+
+        h1 { color: #22d3ee; }
+
+        p { color: #aab8d5; line-height: 1.6; }
+
+        .panel, .plan-card {
+            background: #151d33;
+            border: 1px solid #29344d;
+            border-radius: 14px;
+            padding: 22px;
+            margin: 18px 0;
+        }
+
+        label {
+            display: block;
+            margin: 16px 0 8px;
+            font-weight: bold;
+        }
+
+        select, button {
+            width: 100%;
+            padding: 12px;
+            border-radius: 8px;
+            font-size: 16px;
+        }
+
+        select {
+            background: #0b1020;
+            color: white;
+            border: 1px solid #35415e;
+        }
+
+        button {
+            margin-top: 18px;
+            background: #22d3ee;
+            color: #0b1020;
+            border: none;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        button:disabled { opacity: 0.6; cursor: wait; }
+
+        .back-link { color: #22d3ee; text-decoration: none; }
+
+        .status { color: #86efac; }
+        .error { color: #fda4af; }
+    </style>
+</head>
+<body>
+    <main class="container">
+        <h1>My Smart Study Plan</h1>
+        <p>Choose your daily study time. Your assessment scores will help prioritize topics.</p>
+
+        <a class="back-link" href="dashboard.html">&larr; Back to Dashboard</a>
+
+        <br><br>
+        <a class="back-link" href="progress.html">My Progress</a>
+
+        <section class="panel">
+            <label for="studyTime">Daily available study time</label>
+            <select id="studyTime">
+                <option value="60">1 hour</option>
+                <option value="120" selected>2 hours</option>
+                <option value="180">3 hours</option>
+                <option value="240">4 hours</option>
+            </select>
+
+            <button id="generateBtn" type="button">Generate My Study Plan</button>
+            <p id="message" aria-live="polite"></p>
+        </section>
+
+        <section id="planResults" aria-live="polite"></section>
+    </main>
+
+    <script src="js/study-plan.js"></script>
+</body>
+</html>

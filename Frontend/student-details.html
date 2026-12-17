@@ -1,0 +1,92 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Details | LearnMate</title>
+    <link rel="stylesheet" href="css/admin-dashboard.css">
+    <link rel="stylesheet" href="css/student-details.css">
+</head>
+<body>
+
+    <main class="student-details-container">
+
+        <header class="details-header">
+            <div>
+                <h1>Student Details</h1>
+                <p>View individual student performance.</p>
+            </div>
+
+            <a href="admin-dashboard.html" class="back-btn">
+                ← Back to Dashboard
+            </a>
+        </header>
+
+        <section class="student-info-card">
+            <h2 id="studentName">Loading...</h2>
+            <p id="studentEmail"></p>
+            <p id="studentId"></p>
+        </section>
+
+        <section class="details-stats">
+            <div class="admin-stat-card">
+                <p>Total Assessments</p>
+                <h2 id="totalAssessments">Loading...</h2>
+            </div>
+
+            <div class="admin-stat-card">
+                <p>Average Score</p>
+                <h2 id="averageScore">Loading...</h2>
+            </div>
+
+            <div class="admin-stat-card">
+                <p>Correct Answers</p>
+                <h2 id="totalCorrect">Loading...</h2>
+            </div>
+
+            <div class="admin-stat-card">
+                <p>Wrong Answers</p>
+                <h2 id="totalWrong">Loading...</h2>
+            </div>
+        </section>
+
+        <section class="topic-details-section">
+            <h2>Topic-wise Performance</h2>
+
+            <div id="topicPerformance">
+                Loading performance...
+            </div>
+        </section>
+
+        <section class="topic-details-section">
+    <h2>Study Plan Monitoring</h2>
+
+    <div class="details-stats">
+        <div class="admin-stat-card">
+            <p>Total Planned Minutes</p>
+            <h2 id="plannedMinutes">0</h2>
+        </div>
+
+        <div class="admin-stat-card">
+            <p>Completed Minutes</p>
+            <h2 id="completedMinutes">0</h2>
+        </div>
+
+        <div class="admin-stat-card">
+            <p>Completed Topics</p>
+            <h2 id="completedTopics">0</h2>
+        </div>
+
+        <div class="admin-stat-card">
+            <p>Pending Topics</p>
+            <h2 id="pendingTopics">0</h2>
+        </div>
+    </div>
+</section>
+
+    </main>
+
+    <script src="js/student-details.js"></script>
+</body>
+</html>

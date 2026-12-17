@@ -1,0 +1,158 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard | LearnMate</title>
+    <link rel="stylesheet" href="css/dashboard.css">
+    <link rel="stylesheet" href="css/admin-dashboard.css">
+</head>
+<body>
+
+    <div class="admin-layout">
+
+        <aside class="admin-sidebar">
+            <div class="admin-brand">
+                <h2>Learn<span>Mate</span></h2>
+                <p>ADMIN PANEL</p>
+            </div>
+
+            <nav class="admin-nav">
+                <a href="#overview" class="active">Dashboard</a>
+                <a href="#students">Student Management</a>
+                <a href="#analytics">Performance Analytics</a>
+                <a href="#study-plans">Study Plan Monitoring</a>
+            </nav>
+
+            <button id="logoutBtn" class="admin-logout">
+                Logout
+            </button>
+        </aside>
+
+        <main class="admin-main">
+
+            <header class="admin-topbar">
+                <div>
+                    <h1>Admin Dashboard</h1>
+                    <p>Welcome back! Here's your platform overview.</p>
+                </div>
+
+                <div class="admin-profile">
+                    <span class="admin-avatar">A</span>
+                    <div>
+                        <strong>Administrator</strong>
+                        <small>Admin</small>
+                    </div>
+                </div>
+            </header>
+
+            <section id="overview" class="admin-section">
+                <h2>Platform Overview</h2>
+                <p class="section-description">
+                    Monitor students and overall learning performance.
+                </p>
+
+                <div class="admin-stats">
+
+                    <div class="admin-stat-card">
+                        <span class="stat-icon">👨‍🎓</span>
+                        <p>Total Students</p>
+                        <h2 id="totalStudents">Loading...</h2>
+                        <small>Registered students</small>
+                    </div>
+
+                    <div class="admin-stat-card">
+                        <span class="stat-icon">📝</span>
+                        <p>Total Assessments</p>
+                        <h2 id="totalAssessments">Loading...</h2>
+                        <small>Completed assessments</small>
+                    </div>
+
+                    <div class="admin-stat-card">
+                        <span class="stat-icon">📊</span>
+                        <p>Average Performance</p>
+                        <h2 id="averagePerformance">Loading...</h2>
+                        <small>Overall student average</small>
+                    </div>
+
+                </div>
+            </section>
+
+            <section id="students" class="admin-section">
+                <div class="section-heading">
+                    <div>
+                        <h2>Student Management</h2>
+                        <p class="section-description">
+                            View all registered student accounts.
+                        </p>
+                    </div>
+                    <span class="section-tag">All Students</span>
+                </div>
+
+                <div id="studentsList" class="students-grid">
+                    Loading students...
+                </div>
+            </section>
+
+            <section id="analytics" class="admin-section">
+    <h2>Performance Analytics</h2>
+    <p class="section-description">
+        Overall student performance statistics.
+    </p>
+
+    <div class="admin-stats">
+        <div class="admin-stat-card">
+            <p>Total Assessments</p>
+            <h2 id="analyticsTotalAssessments">0</h2>
+        </div>
+
+        <div class="admin-stat-card">
+            <p>Average Score</p>
+            <h2 id="analyticsAverageScore">0%</h2>
+        </div>
+
+        <div class="admin-stat-card">
+            <p>Highest Score</p>
+            <h2 id="analyticsHighestScore">0%</h2>
+        </div>
+
+        <div class="admin-stat-card">
+            <p>Lowest Score</p>
+            <h2 id="analyticsLowestScore">0%</h2>
+        </div>
+    </div>
+
+    <div class="topic-details-section">
+        <h2>Student-wise Performance</h2>
+        <div class="admin-chart-container">
+    <canvas id="studentPerformanceChart"></canvas>
+</div>
+        <div id="studentPerformanceList" class="students-grid">
+            Loading performance data...
+        </div>
+    </div>
+</section>
+
+            <section id="study-plans" class="admin-section">
+    <h2>Study Plan Monitoring</h2>
+    <p class="section-description">
+        Monitor student study plan progress.
+    </p>
+
+    <div id="adminStudyPlans" class="students-grid">
+        Loading study plans...
+    </div>
+</section>
+
+            <footer class="admin-footer">
+                LearnMate Admin Panel © 2026
+            </footer>
+
+        </main>
+    </div>
+
+    <script src="js/admin-dashboard.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</body>
+</html>

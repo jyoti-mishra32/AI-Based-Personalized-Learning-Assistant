@@ -1,0 +1,315 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Dashboard | AI Learning Assistant</title>
+    <link rel="stylesheet" href="css/dashboard.css">
+</head>
+<body>
+
+<div class="app-layout">
+
+    <!-- LEFT SIDEBAR -->
+    <aside class="sidebar">
+        <a href="dashboard.html" class="brand">
+            <span class="brand-icon">✦</span>
+            <span>Learn<span class="brand-accent">Mate</span></span>
+        </a>
+
+        <p class="sidebar-label">WORKSPACE</p>
+
+        <nav class="sidebar-nav">
+            <a href="dashboard.html" class="nav-link active">
+                <span class="nav-icon">▦</span>
+                <span>Dashboard</span>
+            </a>
+            <a href="subjects.html" class="nav-link">
+                <span class="nav-icon">◫</span>
+                <span>Subjects</span>
+            </a>
+            <a href="results.html" class="nav-link">
+                <span class="nav-icon">▤</span>
+                <span>My Results</span>
+            </a>
+            <a href="recommendations.html" class="nav-link">
+                <span class="nav-icon">✧</span>
+                <span>Recommendations</span>
+            </a>
+            <a href="study-plan.html" class="nav-link">
+                <span class="nav-icon">▣</span>
+                <span>Study Plan</span>
+            </a>
+
+            <a href="progress.html" class="nav-link">
+                <span class="nav-icon">▥</span>
+                <span>My Progress</span>
+            </a>
+            
+            <a href="assessment-history.html" class="nav-link">
+                <span class="nav-icon">◷</span>
+                <span>Assessment History</span>
+            </a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <div class="sidebar-tip">
+                <span class="tip-icon">✦</span>
+                <h3>Keep learning!</h3>
+                <p>Small steps every day lead to big results.</p>
+            </div>
+
+            <a href="#" id="logoutBtn" class="nav-link logout-link">
+                <span class="nav-icon">↪</span>
+                <span>Logout</span>
+            </a>
+        </div>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <p class="topbar-label">YOUR LEARNING SPACE</p>
+                <h2>Student Dashboard</h2>
+            </div>
+            <div class="topbar-status">
+                <span class="status-dot"></span>
+                Personalized learning
+            </div>
+        </header>
+
+        <div class="dashboard-container">
+
+            <!-- WELCOME -->
+            <section class="welcome-section">
+                <div class="welcome-content">
+                    <p class="eyebrow">YOUR PERSONAL LEARNING JOURNEY</p>
+                    <h1>Welcome back, <span id="studentName">Student</span>! 👋</h1>
+                    <p id="dashboardMessage">
+                        Track your learning progress and keep improving.
+                    </p>
+                    <a href="subjects.html" class="primary-button">
+                        Continue Learning <span>→</span>
+                    </a>
+                </div>
+                <div class="welcome-art" aria-hidden="true">
+                    <div class="art-orbit orbit-one"></div>
+                    <div class="art-orbit orbit-two"></div>
+                    <div class="art-core">✦</div>
+                    <span class="art-star star-one">✧</span>
+                    <span class="art-star star-two">✦</span>
+                </div>
+            </section>
+
+            <!-- ASSESSMENT STATS -->
+            <section class="stats-grid">
+                <article class="stat-card">
+                    <div class="stat-top">
+                        <span class="stat-icon cyan-icon">▤</span>
+                        <span class="stat-caption">ASSESSMENTS</span>
+                    </div>
+                    <h2 id="totalAssessments">0</h2>
+                    <p>Total assessments completed</p>
+                </article>
+
+                <article class="stat-card">
+                    <div class="stat-top">
+                        <span class="stat-icon purple-icon">◉</span>
+                        <span class="stat-caption">PERFORMANCE</span>
+                    </div>
+                    <h2 id="averageScore">0%</h2>
+                    <p>Average assessment score</p>
+                </article>
+
+                <article class="stat-card">
+                    <div class="stat-top">
+                        <span class="stat-icon green-icon">✓</span>
+                        <span class="stat-caption">CORRECT</span>
+                    </div>
+                    <h2 id="totalCorrect">0</h2>
+                    <p>Correct answers overall</p>
+                </article>
+
+                <article class="stat-card">
+                    <div class="stat-top">
+                        <span class="stat-icon orange-icon">↗</span>
+                        <span class="stat-caption">TO IMPROVE</span>
+                    </div>
+                    <h2 id="totalWrong">0</h2>
+                    <p>Answers to learn from</p>
+                </article>
+            </section>
+
+            <!-- TOPIC PERFORMANCE -->
+            <section class="panel topic-performance-section">
+                <div class="section-heading">
+                    <div>
+                        <p class="eyebrow">YOUR PROGRESS</p>
+                        <h2>Topic-wise Performance</h2>
+                        <p>Understand your strengths and find areas to improve.</p>
+                    </div>
+                </div>
+
+                <div id="topicPerformanceList" class="topic-performance-list">
+                    <p class="loading-message">Loading topic performance...</p>
+                </div>
+            </section>
+
+            <!-- STUDY PLAN -->
+            <section class="study-plan-dashboard">
+                <div class="section-heading">
+                    <div>
+                        <p class="eyebrow">STAY CONSISTENT</p>
+                        <h2>Study Plan Overview</h2>
+                        <p>Make every study session count.</p>
+                    </div>
+                    <a href="study-plan.html" class="text-link">
+                        View study plan →
+                    </a>
+                </div>
+
+                <div class="stats-grid study-stats-grid">
+                    <article class="stat-card">
+                        <div class="stat-top">
+                            <span class="stat-icon cyan-icon">◷</span>
+                        </div>
+                        <p>Total Planned Time</p>
+                        <h2 id="studyPlannedMinutes">0 min</h2>
+                    </article>
+
+                    <article class="stat-card">
+                        <div class="stat-top">
+                            <span class="stat-icon green-icon">✓</span>
+                        </div>
+                        <p>Completed Study Time</p>
+                        <h2 id="studyCompletedMinutes">0 min</h2>
+                    </article>
+
+                    <article class="stat-card">
+                        <div class="stat-top">
+                            <span class="stat-icon purple-icon">▣</span>
+                        </div>
+                        <p>Completed Topics</p>
+                        <h2 id="studyCompletedTopics">0</h2>
+                    </article>
+
+                    <article class="stat-card">
+                        <div class="stat-top">
+                            <span class="stat-icon orange-icon">◴</span>
+                        </div>
+                        <p>Pending Topics</p>
+                        <h2 id="studyPendingTopics">0</h2>
+                    </article>
+                </div>
+
+                <div class="study-streak-card">
+                    <div class="streak-icon">🔥</div>
+                    <div class="streak-copy">
+                        <p class="muted-label">CURRENT STUDY STREAK</p>
+                        <h2 id="currentStudyStreak">0 Days</h2>
+                        <p id="studyStreakMessage">
+                            Start studying to build your streak!
+                        </p>
+                    </div>
+                    <div class="streak-decoration">✦</div>
+                </div>
+
+                <div class="study-progress panel">
+                    <div class="progress-heading">
+                        <div>
+                            <p class="eyebrow">DAILY TARGET</p>
+                            <h3>Today's Study Progress</h3>
+                        </div>
+                        <strong id="studyProgressPercent">0%</strong>
+                    </div>
+
+                    <div class="progress-track">
+                        <div
+                            id="studyProgressBar"
+                            class="progress-fill"
+                            style="width: 0%">
+                        </div>
+                    </div>
+
+                    <p id="studyProgressMessage">
+                        Generate your study plan to track your progress.
+                    </p>
+                </div>
+            </section>
+
+            <!-- WEEKLY PROGRESS -->
+            <section class="panel weekly-progress-section">
+                <div class="section-heading">
+                    <div>
+                        <p class="eyebrow">YOUR CONSISTENCY</p>
+                        <h2>Weekly Study Progress</h2>
+                        <p>Track your study progress for the last 7 days.</p>
+                    </div>
+                </div>
+
+                <div id="weeklyStudyChart">
+                    Loading weekly progress...
+                </div>
+            </section>
+
+            <!-- RECOMMENDATIONS -->
+            <section class="recommendations-section">
+                <div class="section-heading">
+                    <div>
+                        <p class="eyebrow">POWERED BY PERSONALIZATION</p>
+                        <h2>Recommended Topics</h2>
+                        <p>Focus on these topics to improve your performance.</p>
+                    </div>
+                </div>
+
+                <div id="weakTopicRecommendations" class="recommendations-grid">
+                    Loading recommendations...
+                </div>
+            </section>
+
+            <!-- QUICK ACTIONS -->
+            <section class="quick-actions">
+                <div class="section-heading">
+                    <div>
+                        <p class="eyebrow">READY FOR YOUR NEXT STEP?</p>
+                        <h2>Continue Learning</h2>
+                        <p>Choose where you want to continue.</p>
+                    </div>
+                </div>
+
+                <div class="action-grid">
+                    <a href="subjects.html" class="action-card">
+                        <span class="action-icon">📚</span>
+                        <h3>Explore Subjects <span>↗</span></h3>
+                        <p>Choose a subject and learn its topics.</p>
+                    </a>
+
+                    <a href="subjects.html" class="action-card">
+                        <span class="action-icon">📝</span>
+                        <h3>Practice Tests <span>↗</span></h3>
+                        <p>Test your knowledge with practice questions.</p>
+                    </a>
+
+                    <a href="results.html" class="action-card">
+                        <span class="action-icon">📊</span>
+                        <h3>My Results <span>↗</span></h3>
+                        <p>Review your previous assessment results.</p>
+                    </a>
+                </div>
+            </section>
+
+            <footer class="dashboard-footer">
+                <p>✦ AI-Based Personalized Learning Assistant</p>
+                <span>Keep learning. Keep growing.</span>
+            </footer>
+
+        </div>
+    </main>
+</div>
+
+<script src="js/dashboard.js"></script>
+</body>
+</html>

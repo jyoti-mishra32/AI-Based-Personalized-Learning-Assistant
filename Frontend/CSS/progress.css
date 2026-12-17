@@ -1,0 +1,60 @@
+.main-content {
+    flex: 1;
+    padding: 35px;
+    min-width: 0;
+    color: #ffffff;
+}
+
+.main-content h1 {
+    font-size: 28px;
+    margin-bottom: 10px;
+    color: #ffffff;
+}
+
+.main-content > p {
+    color: #9caec8;
+    margin-bottom: 30px;
+}
+
+.progress-section {
+    margin-top: 35px;
+}
+
+.progress-section h2 {
+    color: #ffffff;
+    font-size: 21px;
+    margin-bottom: 20px;
+}
+
+.progress-cards {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.progress-card {
+    background: #111b30;
+    border: 1px solid #263b5c;
+    border-radius: 14px;
+    padding: 24px;
+}
+
+.progress-card p {
+    color: #9caec8;
+    margin-bottom: 14px;
+}
+
+.progress-card h3 {
+    color: #36d6d0;
+    font-size: 28px;
+}
+
+@media (max-width: 768px) {
+    .progress-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .main-content {
+        padding: 20px;
+    }
+}

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Practice Questions | AI-Based Personalized Learning Assistant</title>
+
+    <link rel="stylesheet" href="css/practice.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <a href="dashboard.html" class="logo">
+            AI-Based Personalized Learning Assistant
+        </a>
+
+        <nav>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="subjects.html">Subjects</a>
+            <a href="#" id="logoutBtn">Logout</a>
+        </nav>
+    </header>
+
+    <main class="practice-page">
+
+        <section class="page-header">
+            <p class="eyebrow">TEST YOUR KNOWLEDGE</p>
+
+            <h1 id="practiceTitle">Practice Questions</h1>
+
+            <p>
+                Answer each question and check your understanding.
+            </p>
+        </section>
+
+        <div id="practiceMessage" class="message">
+            Loading questions...
+        </div>
+
+        <form id="practiceForm">
+
+            <div id="questionsList">
+                <!-- Questions will load from the database -->
+            </div>
+
+            <button type="submit" id="submitBtn" hidden>
+                Submit Answers
+            </button>
+
+        </form>
+
+        <section id="resultSection" hidden>
+            <h2>Practice Result</h2>
+            <p id="resultMessage"></p>
+            <button type="button" id="retryBtn">Try Again</button>
+        </section>
+
+        <a href="subjects.html" class="back-link">
+            ← Back to Subjects
+        </a>
+
+    </main>
+
+    <footer>
+        <p>AI-Based Personalized Learning Assistant</p>
+    </footer>
+
+    <script src="js/practice.js"></script>
+
+</body>
+</html>

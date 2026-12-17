@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Progress | LearnMate</title>
+
+    <link rel="stylesheet" href="css/dashboard.css">
+    <link rel="stylesheet" href="css/progress.css">
+</head>
+<body>
+
+<div class="dashboard-layout">
+
+    <aside class="sidebar">
+        <a href="dashboard.html" class="brand">
+            <span class="brand-icon">✦</span>
+            <span>Learn<span class="brand-accent">Mate</span></span>
+        </a>
+
+        <p class="sidebar-label">WORKSPACE</p>
+
+        <nav class="sidebar-nav">
+            <a href="dashboard.html" class="nav-link">
+                <span class="nav-icon">▦</span>
+                <span>Dashboard</span>
+            </a>
+
+            <a href="subjects.html" class="nav-link">
+                <span class="nav-icon">◫</span>
+                <span>Subjects</span>
+            </a>
+
+            <a href="results.html" class="nav-link">
+                <span class="nav-icon">▤</span>
+                <span>My Results</span>
+            </a>
+
+            <a href="recommendations.html" class="nav-link">
+                <span class="nav-icon">✧</span>
+                <span>Recommendations</span>
+            </a>
+
+            <a href="study-plan.html" class="nav-link">
+                <span class="nav-icon">▣</span>
+                <span>Study Plan</span>
+            </a>
+
+            <a href="progress.html" class="nav-link active">
+                <span class="nav-icon">▥</span>
+                <span>My Progress</span>
+            </a>
+
+            <a href="assessment-history.html" class="nav-link">
+                <span class="nav-icon">◷</span>
+                <span>Assessment History</span>
+            </a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <div class="sidebar-tip">
+                <span class="tip-icon">✦</span>
+                <h3>Keep learning!</h3>
+                <p>Small steps every day lead to big results.</p>
+            </div>
+
+            <a href="#" id="logoutBtn" class="nav-link logout-link">
+                <span class="nav-icon">↪</span>
+                <span>Logout</span>
+            </a>
+        </div>
+    </aside>
+
+    <main class="main-content">
+        <h1>My Learning Progress</h1>
+        <p>Track your daily and weekly learning activities.</p>
+
+        <section class="progress-section">
+    <h2>Daily Progress</h2>
+
+    <div class="progress-cards">
+        <div class="progress-card">
+            <p>Today's Study Time</p>
+            <h3 id="dailyStudyTime">0 min</h3>
+        </div>
+
+        <div class="progress-card">
+            <p>Completed Topics</p>
+            <h3 id="dailyCompletedTopics">0</h3>
+        </div>
+
+        <div class="progress-card">
+            <p>Daily Progress</p>
+            <h3 id="dailyProgressPercent">0%</h3>
+        </div>
+    </div>
+</section>
+
+<section class="progress-section">
+    <h2>Weekly Progress</h2>
+
+    <div class="progress-cards">
+        <div class="progress-card">
+            <p>Weekly Study Time</p>
+            <h3 id="weeklyStudyTime">0 min</h3>
+        </div>
+
+        <div class="progress-card">
+            <p>Completed Topics</p>
+            <h3 id="weeklyCompletedTopics">0</h3>
+        </div>
+
+        <div class="progress-card">
+            <p>Weekly Progress</p>
+            <h3 id="weeklyProgressPercent">0%</h3>
+        </div>
+    </div>
+</section>
+
+<section class="progress-section">
+    <h2>All-Time Progress</h2>
+
+    <div class="progress-cards">
+        <div class="progress-card">
+            <p>Total Planned Minutes</p>
+            <h3 id="allPlannedMinutes">0 min</h3>
+        </div>
+
+        <div class="progress-card">
+            <p>Total Completed Minutes</p>
+            <h3 id="allCompletedMinutes">0 min</h3>
+        </div>
+
+        <div class="progress-card">
+            <p>Total Completed Topics</p>
+            <h3 id="allCompletedTopics">0</h3>
+        </div>
+
+        <div class="progress-card">
+            <p>Overall Completion</p>
+            <h3 id="allProgressPercent">0%</h3>
+        </div>
+    </div>
+</section>
+
+    </main>
+
+</div>
+<script src="js/progress.js"></script>
+</body>
+</html>

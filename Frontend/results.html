@@ -1,0 +1,105 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Results | AI-Based Personalized Learning Assistant</title>
+    <link rel="stylesheet" href="css/results.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <a href="dashboard.html" class="logo">
+            <span class="logo-icon">AI</span>
+            AI-Based Personalized Learning Assistant
+        </a>
+
+        <nav>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="subjects.html">Subjects</a>
+            <a href="progress.html">My Progress</a>
+            <a href="#" id="logoutBtn">Logout</a>
+        </nav>
+    </header>
+
+    <main class="results-page">
+        <section class="results-header">
+            <span class="eyebrow">YOUR PERFORMANCE</span>
+            <h1>My Results</h1>
+            <p>Review your assessment history and track your learning progress.</p>
+        </section>
+
+        <p id="resultsMessage" role="status" aria-live="polite">
+            Loading your results...
+        </p>
+
+        <section id="resultsSummary" class="results-summary" hidden>
+            <article class="summary-card">
+                <p>Total Assessments</p>
+                <h2 id="totalAssessments">0</h2>
+            </article>
+
+            <article class="summary-card">
+                <p>Average Score</p>
+                <h2 id="averageScore">0%</h2>
+            </article>
+
+            <article class="summary-card">
+                <p>Correct Answers</p>
+                <h2 id="totalCorrect">0</h2>
+            </article>
+
+            <article class="summary-card">
+                <p>Wrong Answers</p>
+                <h2 id="totalWrong">0</h2>
+            </article>
+        </section>
+
+        <section class="results-summary">
+    <article class="summary-card">
+        <p>AI Performance Prediction</p>
+        <h2 id="predictedScore">Calculating...</h2>
+        <p id="predictionMessage">
+            Analyzing your assessment performance...
+        </p>
+    </article>
+</section>
+
+        <section class="history-section">
+            <h2>Assessment History</h2>
+
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Assessment ID</th>
+                            <th>Subject</th>
+                            <th>Topic</th>
+                            <th>Assessment Name</th>
+                            <th>Total Questions</th>
+                            <th>Correct</th>
+                            <th>Wrong</th>
+                            <th>Score</th>
+                            <th>Completed At</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="resultsTableBody">
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <a href="subjects.html" class="back-link">
+            ← Practice More
+        </a>
+    </main>
+
+    <footer>
+        <p>AI-Based Personalized Learning Assistant</p>
+    </footer>
+
+    <script src="js/results.js"></script>
+</body>
+</html>
